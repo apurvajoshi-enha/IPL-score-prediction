@@ -108,3 +108,30 @@ with tab2:
     - **Test R² Score:** ~0.84
     """)
     st.info("Predictions are estimates based on historical patterns and don't account for weather, pitch conditions, or player form.")
+# ============================================================
+# DISCLAIMER
+# ============================================================
+
+st.divider()
+
+st.warning(
+    "⚠️ This application is an educational Machine Learning "
+    "project. Its predictions should not be considered a "
+    "guarantee that an price prediction is correct or not."
+)
+
+
+# ============================================================
+# FOOTER
+# ============================================================
+
+st.markdown(
+    """
+    <div class="footer">
+    IPL score predictor System
+    <br>
+    Developed By Apurva Joshi 
+    </div>
+    """,
+    unsafe_allow_html=True
+)
