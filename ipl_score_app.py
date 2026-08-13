@@ -117,7 +117,7 @@ st.divider()
 st.warning(
     "⚠️ This application is an educational Machine Learning "
     "project. Its predictions should not be considered a "
-    "guarantee that an price prediction is correct or not."
+    "guaranteed score prediction."
 )
 
 
